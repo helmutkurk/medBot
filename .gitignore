@@ -11,3 +11,10 @@ recordings/
 eval/results/
 *.tsbuildinfo
 .board/
+cases/generated/
+traces/
+local-only/
+eval/voice/
+
+# Local leaderboard store (nickname, XP, level)
+data/

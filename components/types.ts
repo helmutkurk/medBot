@@ -1,11 +1,11 @@
 import type { CaseSummary, FactCategory } from "../lib/case/types.ts";
 
 export interface InterviewCase extends CaseSummary {
-  facts: { id: string; category: FactCategory; lay: string }[];
+  redFlagCount: number;
+  facts: { id: string; category: FactCategory; lay: string; redFlag: boolean; revealWhen?: string }[];
 }
 
 export interface Health {
-  voice: boolean;
-  text: "mock" | "openai";
+  ready: boolean;
   models: { realtime: string; text: string; transcription: string };
 }
